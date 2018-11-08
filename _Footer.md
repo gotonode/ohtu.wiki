@@ -1,1 +1,1 @@
-This is a test footer.
+Course: [Ohjelmistotuotanto 2018](https://github.com/mluukkai/ohjelmistotuotanto2018/wiki/Ohjelmistotuotanto-syksy-2018)
