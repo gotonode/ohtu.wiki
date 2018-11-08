@@ -1,1 +1,0 @@
-Here's everything related to our first sprint. Feel free to edit this. Use Markdown styling where appropriate.
