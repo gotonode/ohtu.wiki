@@ -1,1 +1,3 @@
-Welcome to the ohtu wiki!
+This is the **main landing page** for this project's wiki.
+
+Please feel free to edit this. ✏️
