@@ -1,4 +1,4 @@
-This page lists all the coding style rules enforced by **Checkstyle**.
+This page lists all the coding style rules enforced by [**Checkstyle**](http://checkstyle.sourceforge.net/).
 
 ### No magic numbers
 A magic number is a number that is used in code that is not a -1, 0, 1 or 2. Magic numbers should be replaced with constants that are defined elsewhere.
