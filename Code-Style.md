@@ -1,4 +1,3 @@
-# Code Style
 This page lists all the coding style rules enforced by **Checkstyle**.
 
 ### No magic numbers
