@@ -12,6 +12,4 @@ A user story is done **if and only if** it satisfies all of the following condit
 * It has been implemented
 * It has been tested
 * It has been documented
-
-Depending on the user story, the following holds true as well:
 * It has been moved into production
