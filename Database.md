@@ -1,1 +1,1 @@
-database stuff
+Information of the database and the database structure will be updated here.
