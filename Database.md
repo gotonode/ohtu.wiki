@@ -3,7 +3,8 @@ Information of the database and the database structure will be updated here.
 ### Initial database diagram:
 ![database diagram](https://github.com/gotonode/ohtu/blob/master/images/ohtu-dbdiagram.jpg)
 
-### Initial CREATE TABLE statements: (to be fine tuned and thought through before actually put into use in the database):
+### Initial CREATE TABLE statements: 
+**(to be fine tuned and thought through before actually put into use in the database)**
 ```
 CREATE TABLE bookmark( 
     id INTEGER PRIMARY KEY, 
