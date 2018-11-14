@@ -9,6 +9,7 @@ Information of the database and the database structure will be updated here.
 CREATE TABLE bookmark( 
     id INTEGER PRIMARY KEY, 
     title varchar(100),
+    addDate Date,
     type varchar(1)
 );  
 
