@@ -5,7 +5,8 @@ Information of the database and the database structure will be updated here.
 
 ### Initial CREATE TABLE statements: 
 **(to be fine tuned and thought through before actually put into use in the database)**
-```
+
+```sql
 CREATE TABLE bookmark( 
     id INTEGER PRIMARY KEY, 
     title varchar(100),
