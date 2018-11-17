@@ -7,16 +7,17 @@ Information of the database and the database structure will be updated here.
 **(to be fine-tuned and thought through before actually put into use in the database)**
 
 ```sql
-CREATE TABLE Bookmark( 
-    id INTEGER PRIMARY KEY, 
-    title varchar(100),
-    addDate Date,
+CREATE TABLE IF NOT EXISTS "Bookmark" (
+    id INTEGER PRIMARY KEY,
+    title varchar(200),
+    addDate datetime default current_timestamp,
     type varchar(1)
-);  
+);
 
-CREATE TABLE Blogpost (
-    id integer,  
-    author varchar(50),
-    url varchar(100),                                                                                                           
-    FOREIGN KEY (id) REFERENCES bookmark(id)); 
+CREATE TABLE IF NOT EXISTS "Blogpost" (
+    id integer NOT NULL,
+    author varchar(100),
+    url varchar(400),
+    FOREIGN KEY (id) REFERENCES bookmark(id)
+); 
 ```
