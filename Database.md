@@ -21,7 +21,7 @@ CREATE TABLE IF NOT EXISTS Blogpost (
 );
 ```
 
-### Here is the code used in [https://yuml.me] to create the database diagram:
+### Here is the code used in https://yuml.me to create the database diagram:
 ```
 [Bookmark|(pk)id:Integer; title:String; addDate:Date; type:Char],
 [Blogpost|(fk)bookmark_id:Bookmark; author:String; url:String]
