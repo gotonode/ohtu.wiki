@@ -1,4 +1,4 @@
-Information of the database and the database structure will be updated here.
+Information of the database and the database structure of the application will be updated here.
 
 ### Initial database diagram:
 ![database diagram](https://github.com/gotonode/ohtu/blob/master/docs/images/ohtu-dbdiagram.jpg)
@@ -19,4 +19,12 @@ CREATE TABLE IF NOT EXISTS Blogpost (
     url varchar(400),
     FOREIGN KEY (id) REFERENCES Bookmark(id)
 );
+```
+
+### Here is the code used in [https://yuml.me] to create the database diagram:
+```
+[Bookmark|(pk)id:Integer; title:String; addDate:Date; type:Char],
+[Blogpost|(fk)bookmark_id:Bookmark; author:String; url:String]
+
+[Bookmark]-[Blogpost]
 ```
