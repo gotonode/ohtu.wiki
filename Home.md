@@ -1,4 +1,6 @@
-This is the **main landing page** for this project's wiki.
+**Bookmarks Database**
+
+Bookmarks Database is a simple app for creating, editing and viewing different types of bookmarks. It's a console-based *Java* application, built using *Gradle* and tested with *JUnit*. Code coverage is done by *JaCoCo* and code style enforcement by *Checkstyle*.
 
 Related links:
 * [Definition of Done](https://github.com/gotonode/ohtu/wiki/Definition-of-Done)
@@ -6,4 +8,4 @@ Related links:
 * [Database](https://github.com/gotonode/ohtu/wiki/Database)
 * [Architecture](https://github.com/gotonode/ohtu/wiki/Architecture)
 
-Please feel free to edit this and other pages in the wiki. Use Markdown styling where appropriate. ✏️
+For our product backlog and sprint backlogs, please see our [GitHub Projects](https://github.com/gotonode/ohtu/projects) -page.
