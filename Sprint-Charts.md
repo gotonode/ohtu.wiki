@@ -3,6 +3,6 @@
 **Displays the amount of remaining tasks at the end of each day**
 ![Sprint 1 hour chart](https://github.com/gotonode/ohtu/blob/master/docs/images/sprint1-hours.jpg)
 
-### Sprint 1 Chart 2
+### Sprint 1 Chart 2:
 **Displays the amount of work hours left at the end of each day**
 ![Sprint 1 tasks chart](https://github.com/gotonode/ohtu/blob/master/docs/images/sprint1-tasks.jpg)
