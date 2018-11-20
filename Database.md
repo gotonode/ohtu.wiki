@@ -1,4 +1,4 @@
-Information of the database and the database structure of the application will be updated here.
+Our application utilises a SQLite database. When the app is startes the database is created in the root file of the project automatically if there is no database already in existance.
 
 ### Initial database diagram:
 ![database diagram](https://github.com/gotonode/ohtu/blob/master/docs/images/ohtu-dbdiagram.jpg)
