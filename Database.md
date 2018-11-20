@@ -1,4 +1,4 @@
-Our application utilises a SQLite database. When the app is startes the database bookmarks.db is created in the root file of the project automatically if there is no database already in existance.
+Our application utilises a SQLite database. When the app is started the database, named bookmarks.db, is created in the root file of the project automatically if there is no database already in existance.
 
 ### Initial database diagram:
 ![database diagram](https://github.com/gotonode/ohtu/blob/master/docs/images/ohtu-dbdiagram.jpg)
