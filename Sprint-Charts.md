@@ -1,5 +1,5 @@
-# Sprint 1 Task Charts:
-### Sprint 1 Chart 1:
+# Sprint 1 Charts:
+### Sprint 1 Task Chart:
 **Displays the amount of remaining tasks at the end of each day**
 ![Sprint 1 hour chart](https://github.com/gotonode/ohtu/blob/master/docs/images/sprint%20charts/sprint1-tasks.jpg)
 
