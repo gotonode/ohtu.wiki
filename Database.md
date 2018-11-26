@@ -1,9 +1,9 @@
-Our application utilises a SQLite database. When the app is started the database, named bookmarks.db, is created in the root file of the project automatically if there is no database already in existance.
+Our application utilises a SQLite database. When the app is started the database, named bookmarks.db, is created in the root file of the project automatically if there is no database already in existence.
 
-### Initial database diagram:
+### The Database Diagram:
 ![database diagram](https://github.com/gotonode/ohtu/blob/master/docs/images/database%20diagram/database-diagram.jpg)
 
-### Initial CREATE TABLE statements: 
+### The CREATE TABLE Statements: 
 
 ```sql
 CREATE TABLE IF NOT EXISTS Bookmark (
@@ -20,12 +20,20 @@ CREATE TABLE IF NOT EXISTS Blogpost (
     PRIMARY KEY (id),
     FOREIGN KEY (id) REFERENCES Bookmark(id)
 );
+
+CREATE TABLE IF NOT EXISTS Video (
+    id integer NOT NULL,
+    url varchar(400),
+    PRIMARY KEY (id),
+    FOREIGN KEY (id) REFERENCES Bookmark(id)
+);
 ```
 
 ### Here is the code used in https://yuml.me to create the database diagram:
 ```
-[Bookmark|(pk)id:Integer; title:String; addDate:Date; type:Char],
-[Blogpost|(fk)bookmark_id:Bookmark; author:String; url:String]
+[Bookmark|(pk) id:Integer; title:String; addDate:Date; type:Char],
+[Blogpost|(pk)(fk) id:Bookmark; author:String; url:String]
+[Video|(pk)(fk) id:Bookmark; url:String]
 
-[Bookmark]-[Blogpost]
+[Bookmark]-[Blogpost], [Bookmark]-[Video]
 ```
