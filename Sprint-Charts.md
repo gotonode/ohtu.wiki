@@ -1,8 +1,17 @@
 # Sprint 1 Charts:
 ### Sprint 1 Task Chart:
 **Displays the amount of remaining tasks at the end of each day**
-![Sprint 1 hour chart](https://github.com/gotonode/ohtu/blob/master/docs/images/sprint%20charts/sprint1-tasks.jpg)
+![Sprint 1 hour chart](https://github.com/gotonode/ohtu/blob/master/docs/images/sprint%20charts/sprint1-tasks.png)
 
 ### Sprint 1 Hours Chart:
 **Displays the amount of work hours left at the end of each day**
-![Sprint 1 tasks chart](https://github.com/gotonode/ohtu/blob/master/docs/images/sprint%20charts/sprint1-hours.jpg)
+![Sprint 1 tasks chart](https://github.com/gotonode/ohtu/blob/master/docs/images/sprint%20charts/sprint1-hours.png)
+
+# Sprint 2 Charts:
+### Sprint 2 Task Chart:
+**Displays the amount of remaining tasks at the end of each day**
+![Sprint 2 hour chart](https://github.com/gotonode/ohtu/blob/master/docs/images/sprint%20charts/sprint2-tasks.png)
+
+### Sprint 2 Hours Chart:
+**Displays the amount of work hours left at the end of each day**
+![Sprint 2 tasks chart](https://github.com/gotonode/ohtu/blob/master/docs/images/sprint%20charts/sprint2-hours.png)
