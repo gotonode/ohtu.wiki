@@ -7,6 +7,8 @@
 **Displays the amount of work hours left at the end of each day**
 ![Sprint 1 tasks chart](https://github.com/gotonode/ohtu/blob/master/docs/images/sprint%20charts/sprint1-hours.png)
 
+***
+
 # Sprint 2 Charts:
 ### Sprint 2 Task Chart:
 **Displays the amount of remaining tasks at the end of each day**
