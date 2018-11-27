@@ -1,5 +1,5 @@
 - [Sprint 1 Charts](#Sprint-1-Charts:)
-- [Sprint 2 Charts](#Sprint-1-Charts:)
+- [Sprint 2](https://github.com/gotonode/ohtu/wiki/Sprint-Charts#sprint-2-charts)
 
 # Sprint 1 Charts:
 ### Sprint 1 Task Chart:
