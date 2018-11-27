@@ -1,3 +1,6 @@
+- [Sprint 1 Charts](#Sprint-1-Charts:)
+- [Sprint 2 Charts](#Sprint-1-Charts:)
+
 # Sprint 1 Charts:
 ### Sprint 1 Task Chart:
 **Displays the amount of remaining tasks at the end of each day**
