@@ -27,13 +27,22 @@ CREATE TABLE IF NOT EXISTS Video (
     PRIMARY KEY (id),
     FOREIGN KEY (id) REFERENCES Bookmark(id)
 );
+
+CREATE TABLE IF NOT EXISTS Book (
+    id integer NOT NULL,
+    author varchar(100),
+    isbn varchar(20),
+    PRIMARY KEY (id),
+    FOREIGN KEY (id) REFERENCES Bookmark(id)
+);
 ```
 
 ### Here is the code used in https://yuml.me to create the database diagram:
 ```
 [Bookmark|(pk) id:Integer; title:String; addDate:Date; type:Char],
-[Blogpost|(pk)(fk) id:Bookmark; author:String; url:String]
-[Video|(pk)(fk) id:Bookmark; url:String]
+[Blogpost|(pk)(fk) id:Bookmark; author:String; url:String],
+[Video|(pk)(fk) id:Bookmark; url:String],
+[Book| (pk)(fk) id:Bookmark; author:String; isbn:String],
 
-[Bookmark]-[Blogpost], [Bookmark]-[Video]
+[Bookmark]-[Blogpost], [Bookmark]-[Video], [Bookmark]-[Book]
 ```
