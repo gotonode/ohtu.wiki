@@ -22,9 +22,9 @@ Our team's synergy was optimal. We held regular meetings regarding the project, 
 
 ### What we learned, what we would've liked to learn, and what felt useless
 
-When working in a Scrum team, even a simple task that could be done in an evening can be strected out to a week's worth of work. Software development in a team adds many layers work in addition to the actual programming (including documentation).
+When working in a Scrum team, even a simple task that could be done in an evening can be stretched out to a week's worth of work. Software development in a team adds many layers work in addition to the actual programming (including documentation).
 
-Being able to elevate and use what other people have learned will work in the benefit of the project, and of each individual in the long run. For a simple example, I (Riku) didn't know of `Cucumber`'s `Background`-feature, but once I saw that it was used, I figured that of course there had to be such a feature. In essence, each member of the development team brings in their own experise and special knowledge which can then be assimilated by the other members.
+Being able to elevate and use what other people have learned will work in the benefit of the project, and of each individual in the long run. For a simple example, I (Riku) didn't know of `Cucumber`'s `Background`-feature, but once I saw that it was used, I figured that of course there had to be such a feature. In essence, each member of the development team brings in their own expertise and special knowledge which can then be assimilated by the other members.
 
 ---
 
