@@ -1,6 +1,4 @@
-**Bookmarks Database**
-
-Bookmarks Database is a simple app for creating, editing and viewing different types of bookmarks. It's a console-based *Java* application, built using *Gradle* and tested with *JUnit*. Code coverage is done by *JaCoCo* and code style enforcement by *Checkstyle*.
+**Bookmarks Database** is a simple app for creating, editing and viewing different types of bookmarks. It's a console-based *Java* application, built using *Gradle*. It is tested with *JUnit* and *Cucumber*. Code coverage is done by *Codecov* and *JaCoCo*. Code style enforcement is by *Checkstyle*.
 
 Related links:
 * [Definition of Done](https://github.com/gotonode/ohtu/wiki/Definition-of-Done)
