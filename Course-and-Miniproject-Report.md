@@ -27,8 +27,5 @@ When working in a Scrum team, even a simple task that could be done in an evenin
 Being able to elevate and use what other people have learned will work in the benefit of the project, and of each individual in the long run. For a simple example, I (Riku) didn't know of `Cucumber`'s `Background`-feature, but once I saw that it was used, I figured that of course there had to be such a feature. In essence, each member of the development team brings in their own expertise and special knowledge which can then be assimilated by the other members.
 
 ---
-
-Last updated: 2018-12-11
-
 Signed and participated,  
 Vivianna, Yumo, Riku
