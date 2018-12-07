@@ -1,5 +1,3 @@
-# Course report
-
 This is **Return Zero**'s report on the course and it's miniproject. It's a project's post-mortem report.
 
 ### Problems encountered in each sprint
