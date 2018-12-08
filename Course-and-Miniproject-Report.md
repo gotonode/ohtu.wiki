@@ -8,7 +8,7 @@ These include problems in the process, teamwork and on the technical side. Due t
 * Duplicate tabs were inserted by IntelliJ IDEA, which annoyed other members (Riku)
 
 #### Problems in sprint 2
-* none
+* JAR file problems (Vivianna edit this)
 
 #### Problems in sprint 3
 * none
