@@ -6,11 +6,19 @@ Our application utilises a SQLite database. When the app is started the database
 ### The CREATE TABLE Statements: 
 
 ```sql
+CREATE TABLE IF NOT EXISTS User (
+    id INTEGER PRIMARY KEY,
+    username varchar(100),
+    password char(128)
+);
+
 CREATE TABLE IF NOT EXISTS Bookmark (
     id INTEGER PRIMARY KEY,
+    user_id integer NOT NULL,
     title varchar(200),
     addDate datetime default current_timestamp,
-    type varchar(1)
+    type varchar(1),
+    FOREIGN KEY (user_id) REFERENCES User(id)
 );
 
 CREATE TABLE IF NOT EXISTS Blogpost (
@@ -39,10 +47,11 @@ CREATE TABLE IF NOT EXISTS Book (
 
 ### Here is the code used in https://yuml.me to create the database diagram:
 ```
-[Bookmark|(pk) id:Integer; title:String; addDate:Date; type:Char],
+[Bookmark|(pk) id:Integer; (fk) user_id:User; title:String; addDate:Date; type:Char],
 [Blogpost|(pk)(fk) id:Bookmark; author:String; url:String],
 [Video|(pk)(fk) id:Bookmark; url:String],
 [Book| (pk)(fk) id:Bookmark; author:String; isbn:String],
+[User| (pk) id:Integer; username:String; password:String],
 
-[Bookmark]-[Blogpost], [Bookmark]-[Video], [Bookmark]-[Book]
+[Bookmark]-[Blogpost], [Bookmark]-[Video], [Bookmark]-[Book], [Bookmark]*-1[User]
 ```
