@@ -14,7 +14,7 @@ These include problems in the process, teamwork and on the technical side. Due t
 * none
 
 #### Problems in sprint 4
-* none
+* The code refactoring of Dao classes and cucumber tests started a bit too late. The code refactoring should be started in the sprint 3, in other words, it should be started as early as possible when we realized that there were too many duplicates in our codes.(Yumo)
 
 ### What went well and what should be improved on future projects
 
