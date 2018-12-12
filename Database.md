@@ -1,4 +1,5 @@
 Our application utilises a SQLite database. When the app is started the database, named bookmarks.db, is created in the root file of the project automatically if there is no database already in existence.
+    The automated tests use a separate database named test.db. Always before executing the tests a new test.db is created and any existing old test database is deleted. The test.db is created into a temporary file and is always deleted after the tests are completed.
 
 ### The Database Diagram:
 ![database diagram](https://github.com/gotonode/ohtu/blob/master/docs/images/database%20diagram/database-diagram.jpg)
