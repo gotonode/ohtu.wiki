@@ -2,13 +2,14 @@ This is **Return Zero**'s report on the course and it's miniproject. It's a proj
 
 ### Problems encountered in each sprint
 
-These include problems in the process, teamwork and on the technical side. Due to the good exercises done prior to starting the miniproject, many technical issues faced weren't carried over to the actual miniproject.
+These include problems in the process, teamwork and on the technical side. Due to the good exercises that were done prior to starting the miniproject, many technical issues faced weren't carried over to the actual miniproject.
 
 #### Problems in sprint 1
 * Duplicate tabs were inserted by IntelliJ IDEA, which annoyed other members (Riku)
 
 #### Problems in sprint 2
 * JAR file problems (Vivianna edit this)
+* Burndown charts were done by Vivianna, and I had some minor problems with communicating my used hours to her (Riku)
 
 #### Problems in sprint 3
 * none
@@ -20,11 +21,15 @@ These include problems in the process, teamwork and on the technical side. Due t
 
 Our team's synergy was optimal. We held regular meetings regarding the project, where issues were discussed. We also held retrospectives, but those didn't turn out to be too useful since our communication during the sprints was so good, there often wasn't anything else to add.
 
+Again, it can't be stressed enough how useful the weekly exercises were. Being able to put them into use almost immediately felt very rewarding. Actually considering how you could implement newly-learned feature X, Y or Z into an ongoing project helps cement the OOP model in the mind.
+
 ### What we learned, what we would've liked to learn, and what felt useless
 
 When working in a Scrum team, even a simple task that could be done in an evening can be stretched out to a week's worth of work. Software development in a team adds many layers of work in addition to the actual programming.
 
 Being able to elevate and use what other people have learned will work in the benefit of the project, and of each individual in the long run. For a simple example, I (Riku) didn't know of `Cucumber`'s `Background`-feature, but once I saw that it was used, I figured that of course there had to be such a feature. In essence, each member of the development team brings in their own expertise and special knowledge which can then be assimilated by the other members.
+
+With the previous in mind, it would've been useful to see at least a tiny glimpse of other team's progress and work. But of course, that would take a lot of time. Perhaps an aggregated post-mortem from all teams? I mean like a simple bullet-point list which contains the top issues faced, top learning experiences etc.
 
 ---
 Signed and participated,  
