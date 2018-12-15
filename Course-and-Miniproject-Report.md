@@ -16,10 +16,11 @@ These include problems in the process, teamwork and on the technical side. Due t
 
 #### Problems in sprint 4
 * The code refactoring of Dao classes and cucumber tests started a bit too late. The code refactoring should be started in the sprint 3, in other words, it should be started as early as possible when we realized that there were too many duplicates in our codes.(Yumo)
+* The using of Powermock in tests to test static methods caused a SQLException which is reported as no suitable driver found for the database.(Yumo)
 
-### What went well and what should be improved on future projects
+### What went well and what should be improved in future projects
 
-Our team's synergy was optimal. We held regular meetings regarding the project, where issues were discussed. We also held retrospectives, but those didn't turn out to be too useful since our communication during the sprints was so good, there often wasn't anything else to add.
+Our team's synergy was optimal. We held regular meetings regarding to the project, where issues were discussed, thus we always had common understandings about our user storys, which improved our synergy. Furthermore, our division of work was clear. For example, Riku wrote most of the UI codes, Vivianna took care about the design of the database and DAO-classes and Yumo wrote the unit tests and cucumber tests. We also held retrospectives, but those didn't turn out to be too useful since our communication during the sprints was so good, there often wasn't anything else to add.
 
 Again, it can't be stressed enough how useful the weekly exercises were. Being able to put them into use almost immediately felt very rewarding. Actually considering how you could implement newly-learned feature X, Y or Z into an ongoing project helps cement the OOP model in the mind.
 
