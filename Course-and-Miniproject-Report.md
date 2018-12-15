@@ -20,7 +20,7 @@ These include problems in the process, teamwork and on the technical side. Due t
 
 ### What went well and what should be improved in future projects
 
-Our team's synergy was optimal. We held regular meetings regarding to the project, where issues were discussed, thus we always had common understandings about our user storys, which improved our synergy. Furthermore, our division of work was clear. For example, Riku wrote most of the UI codes, Vivianna took care about the design of the database and DAO-classes and Yumo wrote the unit tests and cucumber tests. We also held retrospectives, but those didn't turn out to be too useful since our communication during the sprints was so good, there often wasn't anything else to add.
+Our team's synergy was optimal. We held regular meetings regarding to the project, where issues were discussed, thus we always had common understandings about our user storis, which improved our synergy. Furthermore, our division of work was clear. For example, Riku wrote most of the UI codes, Vivianna took care about the design of the database and DAO-classes and Yumo wrote the unit tests and cucumber tests. We also held retrospectives, but those didn't turn out to be too useful since our communication during the sprints was so good, there often wasn't anything else to add.
 
 Again, it can't be stressed enough how useful the weekly exercises were. Being able to put them into use almost immediately felt very rewarding. Actually considering how you could implement newly-learned feature X, Y or Z into an ongoing project helps cement the OOP model in the mind.
 
@@ -31,6 +31,8 @@ When working in a Scrum team, even a simple task that could be done in an evenin
 Being able to elevate and use what other people have learned will work in the benefit of the project, and of each individual in the long run. For a simple example, I (Riku) didn't know of `Cucumber`'s `Background`-feature, but once I saw that it was used, I figured that of course there had to be such a feature. In essence, each member of the development team brings in their own expertise and special knowledge which can then be assimilated by the other members.
 
 With the previous in mind, it would've been useful to see at least a tiny glimpse of other team's progress and work. But of course, that would take a lot of time. Perhaps an aggregated post-mortem from all teams? I mean like a simple bullet-point list which contains the top issues faced, top learning experiences etc.
+
+In addition, our assistant who played the role of a product owner could be more "fastidious" in some cases. Our assistant was usually satisfied with our product while validating the requirements specification. In could be more challenging and closer to real software development if the assistant could show his unsatisfying in some cases, such as "The feature you implemented wasn't the one I wanted", or change his mind suddenly, "I wanted this user story before but I don't want it now".  
 
 ---
 Signed and participated,  
