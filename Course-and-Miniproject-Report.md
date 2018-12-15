@@ -9,7 +9,7 @@ These include problems in the process, teamwork and on the technical side. Due t
 
 #### Problems in sprint 2
 * JAR file problems (Vivianna will edit this before the deadline of 22.12)
-* Burndown charts were done by Vivianna, and I had some minor problems with communicating my used hours to her (Riku). But by no means where these any major communication problems. I (Vivianna) just asked for some minor changes having to do with the form in which the used hours where reported to me. Those changes saved me some time in the future sprints in regards to creating our sprint charts and checking their accuracy and consistency with our sprint backlogs.
+* Burndown charts were done by Vivianna, and I had some minor problems with communicating my used hours to her (Riku). But by no means where these any major communication problems. I (Vivianna) just hoped for some minor changes having to do with the form in which the used hours where reported to me. Those changes saved me some time in the future sprints in regards to creating our sprint charts and checking their accuracy and consistency with our sprint backlogs.
 #### Problems in sprint 3
 * none
 
