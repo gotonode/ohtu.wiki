@@ -6,12 +6,14 @@ These include problems in the process, teamwork and on the technical side. Due t
 
 #### Problems in sprint 1
 * Duplicate tabs were inserted by IntelliJ IDEA, which annoyed other members (Riku)
+* Getting Codecov to properly ignore the Main-class was a minor hurdle
 
 #### Problems in sprint 2
-* JAR file problems (Vivianna will edit this before the deadline of 22.12)
+* JAR file problems (Vivianna will edit this before the deadline of 22.12) also include the necessity to create a fat JAR
 * Burndown charts were done by Vivianna, and I had some minor problems with communicating my used hours to her (Riku). But by no means where these any major communication problems. I (Vivianna) just hoped for some minor changes having to do with the form in which the used hours where reported to me. Those changes saved me some time in the future sprints in regards to creating our sprint charts and checking their accuracy and consistency with our sprint backlogs.
+
 #### Problems in sprint 3
-* none
+* None were identified
 
 #### Problems in sprint 4
 * The code refactoring of Dao classes and cucumber tests started a bit too late. The code refactoring should be started in the sprint 3, in other words, it should be started as early as possible when we realized that there were too many duplicates in our codes.(Yumo)
