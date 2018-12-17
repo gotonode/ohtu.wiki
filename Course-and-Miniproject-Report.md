@@ -5,7 +5,7 @@ This is **Return Zero**'s report on the course and it's miniproject. It's a proj
 These include problems in the process, teamwork and on the technical side. Due to the good exercises that were done prior to starting the miniproject, many technical issues faced weren't carried over to the actual miniproject.
 
 #### Problems in sprint 1
-* Duplicate tabs were inserted by IntelliJ IDEA, which annoyed other members (Riku)
+* Duplicate tabs were inserted by `IntelliJ IDEA`, which annoyed other members (Riku)
 * Getting Codecov to properly ignore the Main-class was a minor hurdle
 
 #### Problems in sprint 2
@@ -14,10 +14,11 @@ These include problems in the process, teamwork and on the technical side. Due t
 
 #### Problems in sprint 3
 * The threshold of editing code that another team member had written was a small issue, which we talked through and agreed on the collective code ownership; that all code is free to be edited by anyone
+* Writing unified code (e.g. everyone either using spaces or tabs) wasn't enforced and perhaps we should have enabled more `Checkstyle` rules, after discussing and agreeing which rules everyone agrees to
 
 #### Problems in sprint 4
-* The code refactoring of Dao classes and cucumber tests started a bit too late. The code refactoring should be started in the sprint 3, in other words, it should be started as early as possible when we realized that there were too many duplicates in our codes.(Yumo)
-* The using of Powermock in tests to test static methods caused a SQLException which is reported as no suitable driver found for the database.(Yumo)
+* The code refactoring of DAO classes and cucumber tests started a bit too late. The code refactoring should be started in the sprint 3, in other words, it should be started as early as possible when we realized that there were too many duplicates in our codes.(Yumo)
+* The using of `Powermock` in tests to test static methods caused a `SQLException` which is reported as no suitable driver found for the database.(Yumo)
 
 ### What went well and what should be improved in future projects
 
