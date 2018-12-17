@@ -1,5 +1,7 @@
 This is **Return Zero**'s report on the course and it's miniproject. It's a project's post-mortem report.
 
+TODO: Remove this line. Make this whole document take 2,3-2,5 A4 pages on Word (etc) because of the titles taking up space and bullet lists usually being more compact. Add other TODO items here.
+
 ### Problems encountered in each sprint
 
 These include problems in the process, teamwork and on the technical side. Due to the good exercises that were done prior to starting the miniproject, many technical issues faced weren't carried over to the actual miniproject.
