@@ -8,7 +8,7 @@ These include problems in the process, teamwork and on the technical side. Due t
 
 #### Problems in sprint 1
 * Duplicate tabs were inserted by `IntelliJ IDEA`, which annoyed other members (Riku)
-* Getting Codecov to properly ignore the Main-class was a minor hurdle
+* Getting `Codecov` to properly ignore the Main-class was a minor hurdle
 
 #### Problems in sprint 2
 * JAR file problems (Vivianna will edit this before the deadline of 22.12) also include the necessity to create a fat JAR
