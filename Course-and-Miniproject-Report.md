@@ -13,7 +13,7 @@ These include problems in the process, teamwork and on the technical side. Due t
 * Burndown charts were done by Vivianna, and I had some minor problems with communicating my used hours to her (Riku). But by no means where these any major communication problems. I (Vivianna) just hoped for some minor changes having to do with the form in which the used hours where reported to me. Those changes saved me some time in the future sprints in regards to creating our sprint charts and checking their accuracy and consistency with our sprint backlogs.
 
 #### Problems in sprint 3
-* None were identified /// but I think we should write something here, if we think of something relevant (perhaps go through the commit history of sprint 3 and check from there)
+* The threshold of editing code that another team member had written was a small issue, which we talked through and agreed on the collective code ownership; that all code is free to be edited by anyone
 
 #### Problems in sprint 4
 * The code refactoring of Dao classes and cucumber tests started a bit too late. The code refactoring should be started in the sprint 3, in other words, it should be started as early as possible when we realized that there were too many duplicates in our codes.(Yumo)
