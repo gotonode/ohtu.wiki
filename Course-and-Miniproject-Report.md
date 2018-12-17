@@ -38,7 +38,7 @@ With the previous in mind, it would've been useful to see at least a tiny glimps
 
 In addition, our assistant who played the role of a product owner could be more "fastidious" in some cases. Our assistant was usually satisfied with our product while validating the requirements specification. In could be more challenging and closer to real software development if the assistant could show his unsatisfying in some cases, such as "The feature you implemented wasn't the one I wanted", or change his mind suddenly, "I wanted this user story before but I don't want it now".
 
-Regarding agile methodologies, Scrum was gone through in depth but I would've liked to see some more comparisons to eXtreme Programming (XP). Perhaps a chart illustrating the differences?
+Regarding agile methodologies, Scrum was gone through in depth but I would've liked to see some more comparisons to eXtreme Programming (XP). Perhaps a chart illustrating the differences? This would've explained what is basic agile and what is specific to Scrum/XP.
 
 ---
 Signed and participated,  
