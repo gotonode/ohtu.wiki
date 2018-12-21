@@ -1,7 +1,5 @@
 This is **Return Zero**'s report on the course and it's miniproject. It's a project's post-mortem report.
 
-> TODO: Remove this line. Make this whole document take 2,3-2,5 A4 pages on Word (etc) because of the titles taking up space and bullet lists usually being more compact. Add other TODO items here.
-
 ### Problems encountered in each sprint
 
 These include problems in the process, teamwork and on the technical side. Due to the good exercises that were done prior to starting the miniproject, many technical issues faced weren't carried over to the actual miniproject.
@@ -11,6 +9,7 @@ These include problems in the process, teamwork and on the technical side. Due t
 * Getting `Codecov` to properly ignore the Main-class was a minor hurdle
 
 #### Problems in sprint 2
+* In sprint 2 I (Vivianna) was in charge of making the necessary changes for our application to be able to communicate with our database when started from a jar file. I modified our jar file to be always created as a fat jar so as to have it contain all the necessary information. I struggled with getting the jar file to be capable of accessing the data of the SQL script file createstatements.sql, where the CREATE statements for our database are located. In the end I ran out of time and had to have the CREATE statements be executed temporarily via a method instead of the script. Riku finally managed to make our jar file access our SQL script file during the next sprint.
 * JAR file problems (Vivianna will edit this before the deadline of 22.12) also include the necessity to create a fat JAR
 * Burndown charts were done by Vivianna, and I had some minor problems with communicating my used hours to her (Riku). But by no means where these any major communication problems. I (Vivianna) just hoped for some minor changes having to do with the form in which the used hours where reported to me. Those changes saved me some time in the future sprints in regards to creating our sprint charts and checking their accuracy and consistency with our sprint backlogs.
 
